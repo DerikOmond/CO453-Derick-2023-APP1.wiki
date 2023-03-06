@@ -30,7 +30,7 @@ The Application should:
 12. Output an error message when an invalid unit choice is entered
 
 ### Outstanding Features (>=85%)
-Only one of the the following features is required to achieve an outstanding application
+Only one of the following features is required to achieve an outstanding application
 
 13. A Mobile Phone App version of the distance converter or
 14. A console version that offers a choice of at least 6 different units of length 
@@ -39,7 +39,7 @@ Only one of the the following features is required to achieve an outstanding app
 ## UML Design
 ### Activity Diagram
 *The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
-![Activity Diagram](https://github.com/DerikOmond/CO453-Derick-2023-APP1/blob/main/Images/Screenshot%202023-03-06%20084054.png)
+![Activity Diagram](https://github.com/DerikOmond/CO453-Derick-2023-APP1/blob/main/Images/Flow%20Diagram.png)
 ### Class Diagram
 *The student should add a Class diagram of their completed App01 here*
 
