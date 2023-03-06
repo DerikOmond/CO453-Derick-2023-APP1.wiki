@@ -52,12 +52,15 @@ One Sample Conversion with valid data
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
-and the system display a sensible error message and prompts the user again.
+and the system display a sensible error message and prompts the user again. - Incompleted
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
+![Inalic Choice](https://github.com/DerikOmond/CO453-Derick-2023-APP1/blob/main/Images/Screenshot3.png)
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
+
+![Outstanding Feature](https://github.com/DerikOmond/CO453-Derick-2023-APP1/blob/main/Images/Screenshot4.png)
 
 ## Feature Testing
 ### Unit Testing (50% of Testing)
@@ -70,24 +73,31 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 2.0 | 10560 | 10560 | ok |
+| 02 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | ok |
+| 03 | Miles to Metres | metres = 2.0 | 3218.69 | 3218.68 | ok |
+| 04 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0 | ok |
+| 05 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | ok |
+| 06 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 | ok |
+| 07 | Miles to Yards | miles = 2.0 | 3520 | 3520 | ok |
+| 08 | Miles to Kilometres | miles = 2.0 | 3.21869 | 3.21869 | ok |
+| 09 | Miles to Inches | miles = 2.0 | 126720 | 126720 | ok |
+| 10 | Yards to Miles | yards = 3520 | 2.0 | 2.0 | ok |
+| 11 | Kilometres to Miles | kilometres = 3.21869 | 2.0 | 2.0 | ok |
+| 12 | Inches to Miles | inches = 126720 | 2.0 | 2.0 | ok |
+
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Program Closes | Cannot convert data type |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | feet = -26400 | Negative values are accepted |
+| 03 | Invalid unit choice | choice = 55 | Error Message & repeat | Error Message & repeat | Repeated |
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation****
+1. Improvement - Negative values should not be accepted as distance can only be positive.
+2. Extension - Create a web application using .NET web app version.
+3. Limitation - Distances are limited to the size of a double data type.
+4. Improvement - Make location in the input process more obvious
+5. Limitation - No option to reinput values. 
